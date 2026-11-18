@@ -1,0 +1,48 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form: Input Elements,Label and Fieldset</title>
+    <style>
+        .box{
+            border: 2px solid rgb(0, 245, 33); padding: 20px;
+        }
+        .margin{
+            margin-left: 3%;
+            margin-right: 3%;
+        }
+     </style>
+</head>
+<body>
+    <div class="box">
+        <div class="margin">
+            <form action="#" method="post">
+        <fieldset>
+            <legend>Personal Details</legend>
+            <label for="name">Full Name:</label>          
+            <input type="text" name="name" id="name" placeholder="" required>
+            <br><br>
+    <label for="email">Email:</label>
+    <input type="email" name="email" id="email" placeholder="" required>
+    <br><br>
+    <label for="password">Password:</label>
+    <input type="password" name="password" id="password" placeholder="" required>
+    <br><br>
+    <label for="gender">Gender:</label>
+    <input type="radio" name="gender" id="male" value="male" required>
+    <label for="male">Male</label>
+    <input type="radio" name="gender" id="female" value="female" required>
+    <label for="female">Female</label>
+    <br><br>
+    <label for="Hobbies">Hobbies:</label>
+    <input type="checkbox" name="reading" id="reading" value="reading">
+    <label for="reading">Reading</label>
+    <input type="checkbox" name="coding" id="coding" value="coding">
+    <label for="coding">Coding</label>
+    <br><br>
+    <label for="dob">DOB:</label>
+    <input type="DOB" name="Date of Birth" id="Date of Birth" placeholder="" required>
+    </div>
+    </div>
+</body>
+</html>
