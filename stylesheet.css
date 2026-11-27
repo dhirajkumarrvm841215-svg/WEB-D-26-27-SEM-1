@@ -1,0 +1,13 @@
+h1{
+    background-color: brown;
+    color: white;
+}
+body{
+    background-color:white;
+    align="center"
+}
+.details {
+    display:flex;
+    align-items:flex-start;
+    gap: 10px;
+}
