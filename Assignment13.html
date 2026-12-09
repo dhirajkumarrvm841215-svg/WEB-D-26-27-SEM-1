@@ -1,0 +1,46 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rowspan and Colspan(Timetable)</title>
+    <style>
+        .box{
+            border: 2px solid rgb(0, 245, 33); padding: 20px;
+        }
+        .margin{
+            margin-left: 3%;
+            margin-right: 3%;
+        }
+     </style>
+</head>
+<body>
+    <div class="box">
+        <div class="margin">
+            <caption align="center"><b>Weekly Timetable</b></caption>
+            <table border="1" cellspacing="0">
+                <tr>
+                    <th> Day </th>
+                    <th> 9-10 </th>
+            <th> 10-11 </th>
+            <th> 11-12 </th>
+        </tr>
+        <tr>
+            <td> Mon </td>
+            <td> Maths </td>
+            <td> HTML </td>
+            <td rowspan="2"> Web Lab </td>
+        </tr>
+        <tr>
+            <td> Tue </td>
+            <td> DBMS </td>
+            <td> OS </td>
+        </tr>
+        <tr>
+            <td> Wed </td>
+            <td colspan="3" align="center">Seminar</td>
+        </tr>
+    </table>
+    </div>
+    </div>
+</body>
+</html>
