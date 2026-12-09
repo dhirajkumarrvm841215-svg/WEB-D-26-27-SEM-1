@@ -1,0 +1,74 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Project: Accessible Student Admission Page</title>
+    <style>
+        .box{
+            border: 2px solid rgb(0, 245, 33);
+        }
+        .margin{
+            margin-left: 3%;
+            margin-right: 3%;
+        }
+    </style>
+</head>
+
+<body>
+        <div class="box">
+            <div class="margin">
+    <h1 style="background-color: blue; color: white;" align="center">ABES Engineering College Admission 2026</h1>
+    <div class="center">
+    <h3>Courses and Fees</h3>
+    <caption align="center">Available Courses</caption>
+    <table border="1" cellspacing="0" width="100%">
+        <tr style="background-color:rgb(114, 198, 250);">
+            <th>Course</th>
+            <th>Seats</th>
+            <th>Fees</th>
+        </tr>
+        <tr>
+            <td>B.Tech</td>
+            <td>120</td>
+            <td> &#8377 90,000</td>
+        </tr>
+        <tr>
+            <td>BCA</td>
+            <td>60</td>
+            <td> &#8377 45,000</td>
+    </table>
+    <br><br>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Application Form</legend>
+            <label for="Name">Name:</label>
+            <br>
+            <input type="text" name="full name" placeholder="">
+            <br><br>
+            <label for="Email">Email:</label>
+            <br>
+            <input type="email" name="email" placeholder="">
+            <br><br>
+            <label for="Course">Course:</label>
+            <br>
+            <select>
+                <option value="B.Tech CSE">B.Tech CSE</option>
+                <option value="BCA">BCA</option>
+                <option value="BBA">BBA</option>
+            </select>
+            <br><br>
+            <label for="Statement">Statement:</label>
+            <br>
+            <textarea name="statement" placeholder="" rows="4" cols="50"></textarea>
+            <br><br>
+            <button type="Submit">Apply</button>
+        </fieldset>
+    </form>
+    </div>
+    <p style="background-color:blue; color:white; text-align:center;">&copy; 2026 ABES Engineering College.</p>
+    </div>
+    </div>
+</body>
+
+</html>
