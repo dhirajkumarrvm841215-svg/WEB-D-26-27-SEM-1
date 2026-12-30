@@ -4,7 +4,7 @@
     box-sizing: border-box;
 }
 
-html, body{
+body{
     height: 60%;
     width: 80%;
 }
@@ -30,7 +30,7 @@ html, body{
 }
 
 #content{
-    height: 88%;
+    height: 90%;
     width: 100%;
     display: flex;
     align-items: center;
